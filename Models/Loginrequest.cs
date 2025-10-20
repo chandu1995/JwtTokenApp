@@ -1,0 +1,8 @@
+﻿namespace Jwtdemo.Models
+{
+    public class Loginrequest
+    {
+        public string Username { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+}

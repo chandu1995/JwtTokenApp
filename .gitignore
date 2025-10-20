@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+*.user
+*.vs/
+*.exe
+*.dll
+.vscode/
+appsettings.Development.json
+
+# Angular / Node
+jwt-auth-demo/node_modules/
+jwt-auth-demo/dist/
+npm-debug.log
+yarn-error.log
+
+# Logs & temp
+*.log
+.DS_Store
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
